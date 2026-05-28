@@ -1,0 +1,22 @@
+{
+  "name": "wc-ghost",
+  "version": "0.1.0",
+  "description": "CLI WalletConnect ghost wallet — pair with a dApp using any wallet address and chain, no private key required.",
+  "type": "module",
+  "bin": {
+    "wc-ghost": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@walletconnect/core": "^2.17.0",
+    "@walletconnect/web3wallet": "^1.16.0",
+    "@walletconnect/utils": "^2.17.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  }
+}
